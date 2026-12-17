@@ -1,0 +1,65 @@
+Definiciones cargadas; no se accedió a la placa. Ver PROCEDIMIENTO.md.
+Usar icache4::probar ETIQUETA 1 para completar la corrida.
+PASS: paquetes y 4032 archivos de respaldo intactos; prueba íntegra. No valida hardware.
+attempting to launch hw_server
+
+****** Xilinx hw_server v2026.1
+  **** Build date : May 29 2026 at 20:56:35
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+INFO: hw_server application started
+INFO: Use Ctrl-C to exit hw_server application
+
+INFO: To connect to this hw_server instance use url: TCP:127.0.0.1:3121
+
+EJECUTAR rrd pc Y GUARDAR SALIDA. Debe estar en 0xFFFC85EC o 0xFFFC85F0 (XFsbl_Loop de ESTE ELF).
+Si coincide: cacheprobe::cargar <PC_LEIDO>. Si no: detener, guardar fallo y reiniciar procedimiento completo.
+FSBL PC=0xFFFC85F0 estado=0x00000000
+REG 0xFF5E00C0 = 0x01010A00
+REG 0xFFCA3010 = 0xA0002FDE
+REG 0xFD070004 = 0x00000001
+REG 0xFD080030 = 0x80004FFF
+REG 0xFF0A0054 = 0x00000000
+REG 0xFF0A0344 = 0x80000000
+REG 0xFF0A0348 = 0x80000000
+REG 0xFD380000 = 0x000003B1
+REG 0xFD380014 = 0x000003B1
+REG 0xFF5E00C0 = 0x01010A00
+REG 0xFFCA3010 = 0xA0002FDE
+REG 0xFD070004 = 0x00000001
+REG 0xFD080030 = 0x80004FFF
+REG 0xFF0A0054 = 0x00000000
+REG 0xFF0A0344 = 0x80000000
+REG 0xFF0A0348 = 0x80000000
+REG 0xFD380000 = 0x000003B1
+REG 0xFD380014 = 0x000003B1
+Evidencia: /home/nachofalchi/Documents/ChatGPT/Tesis/Automatizacion-FPU-100MHz/campana_caches_100MHz_20261113/prueba_placa_caches/evidencia/matmul_20261127_r1_m1
+{
+  "resultado": "PASS_MATMUL",
+  "modo": 1,
+  "csr_i": 1,
+  "csr_d": 0,
+  "lado_matriz": 64,
+  "fma_por_ejecucion": 262144,
+  "elementos_verificados": 24576,
+  "ciclos_todas_las_ejecuciones": [
+    16352401,
+    16352121,
+    16352102,
+    16352121,
+    16352100,
+    16352121
+  ],
+  "ciclos_primera": 16352401,
+  "ciclos_mediana_restantes": 16352121,
+  "misses_d_todas_las_ejecuciones": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fflags": 0
+}

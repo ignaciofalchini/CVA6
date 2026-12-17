@@ -1,0 +1,9 @@
+kr260-100mhz.tar.gz
+reference/
+paquete_ddr_100mhz/*.bit
+paquete_ddr_100mhz/*.ltx
+paquete_ddr_100mhz/*.xsa
+paquete_ddr_100mhz/*.elf
+paquete_ddr_100mhz/*.dcp
+paquete_ddr_100mhz/*.bin
+__pycache__/

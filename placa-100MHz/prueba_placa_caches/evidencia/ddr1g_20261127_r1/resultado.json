@@ -1,0 +1,21 @@
+{
+  "resultado": "PASS_DDR_1GIB",
+  "fase": 4,
+  "bloques_en_fase": 1024,
+  "bloques_por_pasada": [
+    1024,
+    1024,
+    1024,
+    1024
+  ],
+  "errores_cva6": 0,
+  "csr_d": 0,
+  "ciclos": 13597989067,
+  "primera_direccion_cva6": "0x80001000",
+  "ultima_direccion_cva6": "0xbfffdfff",
+  "bytes_por_patron": 1073729536,
+  "patrones_verificados": 2,
+  "comparaciones_de_64_bits": 268432384,
+  "muestras_ps_de_64_bits": 2048,
+  "errores_ps": 0
+}

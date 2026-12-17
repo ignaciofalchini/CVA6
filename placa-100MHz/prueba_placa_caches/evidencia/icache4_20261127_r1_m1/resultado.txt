@@ -1,0 +1,3 @@
+PASS_ICACHE_4VIAS
+estado=1 fase=4 nonce=1795804035705994 modo=1
+CSR I=1 | misses frío=264 | misses caliente=2 | vueltas calientes=1024 | ciclos calientes=5850152

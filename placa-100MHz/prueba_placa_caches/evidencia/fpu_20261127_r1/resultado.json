@@ -1,0 +1,233 @@
+{
+  "resultado": "PASS_FPU",
+  "casos_probados": 25,
+  "casos_correctos": 25,
+  "casos_fallidos": [],
+  "casos": [
+    {
+      "id": 1,
+      "caso": "FCVT.S.W -37",
+      "bits_esperados": "0xc2140000",
+      "bits_leidos": "0xc2140000",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    },
+    {
+      "id": 2,
+      "caso": "FCVT.S.W 16777217, RNE",
+      "bits_esperados": "0x4b800000",
+      "bits_leidos": "0x4b800000",
+      "fflags_esperados": 1,
+      "fflags_leidos": 1,
+      "ok": true
+    },
+    {
+      "id": 3,
+      "caso": "FCVT.S.WU 4294967295, RNE",
+      "bits_esperados": "0x4f800000",
+      "bits_leidos": "0x4f800000",
+      "fflags_esperados": 1,
+      "fflags_leidos": 1,
+      "ok": true
+    },
+    {
+      "id": 4,
+      "caso": "FCVT.D.L 9007199254740993, RNE",
+      "bits_esperados": "0x4340000000000000",
+      "bits_leidos": "0x4340000000000000",
+      "fflags_esperados": 1,
+      "fflags_leidos": 1,
+      "ok": true
+    },
+    {
+      "id": 5,
+      "caso": "FCVT.D.WU 4294967295",
+      "bits_esperados": "0x41efffffffe00000",
+      "bits_leidos": "0x41efffffffe00000",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    },
+    {
+      "id": 6,
+      "caso": "FCVT.D.S -1.5",
+      "bits_esperados": "0xbff8000000000000",
+      "bits_leidos": "0xbff8000000000000",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    },
+    {
+      "id": 7,
+      "caso": "FCVT.S.D 1+2^-24, RNE",
+      "bits_esperados": "0x3f800000",
+      "bits_leidos": "0x3f800000",
+      "fflags_esperados": 1,
+      "fflags_leidos": 1,
+      "ok": true
+    },
+    {
+      "id": 8,
+      "caso": "FCVT.S.D 1+2^-24, RUP",
+      "bits_esperados": "0x3f800001",
+      "bits_leidos": "0x3f800001",
+      "fflags_esperados": 1,
+      "fflags_leidos": 1,
+      "ok": true
+    },
+    {
+      "id": 9,
+      "caso": "FCVT.W.S 2.5, RNE",
+      "bits_esperados": "0x2",
+      "bits_leidos": "0x2",
+      "fflags_esperados": 1,
+      "fflags_leidos": 1,
+      "ok": true
+    },
+    {
+      "id": 10,
+      "caso": "FCVT.W.S -3.75, RTZ",
+      "bits_esperados": "0xfffffffffffffffd",
+      "bits_leidos": "0xfffffffffffffffd",
+      "fflags_esperados": 1,
+      "fflags_leidos": 1,
+      "ok": true
+    },
+    {
+      "id": 11,
+      "caso": "FCVT.WU.D -1, RNE",
+      "bits_esperados": "0x0",
+      "bits_leidos": "0x0",
+      "fflags_esperados": 16,
+      "fflags_leidos": 16,
+      "ok": true
+    },
+    {
+      "id": 12,
+      "caso": "FCVT.L.D -7, RTZ",
+      "bits_esperados": "0xfffffffffffffff9",
+      "bits_leidos": "0xfffffffffffffff9",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    },
+    {
+      "id": 13,
+      "caso": "FCVT.W.S +inf, RNE",
+      "bits_esperados": "0x7fffffff",
+      "bits_leidos": "0x7fffffff",
+      "fflags_esperados": 16,
+      "fflags_leidos": 16,
+      "ok": true
+    },
+    {
+      "id": 14,
+      "caso": "FCVT.WU.S 2147483648, RNE",
+      "bits_esperados": "0xffffffff80000000",
+      "bits_leidos": "0xffffffff80000000",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    },
+    {
+      "id": 15,
+      "caso": "FMADD.S 1.5*2+0.25",
+      "bits_esperados": "0x40500000",
+      "bits_leidos": "0x40500000",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    },
+    {
+      "id": 16,
+      "caso": "FMADD.D (-3)*0.5+2",
+      "bits_esperados": "0x3fe0000000000000",
+      "bits_leidos": "0x3fe0000000000000",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    },
+    {
+      "id": 17,
+      "caso": "FMSUB.S 2*3-1.25",
+      "bits_esperados": "0x40980000",
+      "bits_leidos": "0x40980000",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    },
+    {
+      "id": 18,
+      "caso": "FMSUB.D (-2)*3-0.5",
+      "bits_esperados": "0xc01a000000000000",
+      "bits_leidos": "0xc01a000000000000",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    },
+    {
+      "id": 19,
+      "caso": "FNMSUB.D -(2*3)+7",
+      "bits_esperados": "0x3ff0000000000000",
+      "bits_leidos": "0x3ff0000000000000",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    },
+    {
+      "id": 20,
+      "caso": "FNMADD.S -(1.5*2)-1",
+      "bits_esperados": "0xc0800000",
+      "bits_leidos": "0xc0800000",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    },
+    {
+      "id": 21,
+      "caso": "FMADD.S (1+2^-23)*(1-2^-23)-1",
+      "bits_esperados": "0xa8800000",
+      "bits_leidos": "0xa8800000",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    },
+    {
+      "id": 22,
+      "caso": "FMADD.D (1+2^-52)*(1-2^-52)-1",
+      "bits_esperados": "0xb970000000000000",
+      "bits_leidos": "0xb970000000000000",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    },
+    {
+      "id": 23,
+      "caso": "FMADD.S inf*0+1",
+      "bits_esperados": "0x7fc00000",
+      "bits_leidos": "0x7fc00000",
+      "fflags_esperados": 16,
+      "fflags_leidos": 16,
+      "ok": true
+    },
+    {
+      "id": 24,
+      "caso": "FMADD.D inf*0+1",
+      "bits_esperados": "0x7ff8000000000000",
+      "bits_leidos": "0x7ff8000000000000",
+      "fflags_esperados": 16,
+      "fflags_leidos": 16,
+      "ok": true
+    },
+    {
+      "id": 25,
+      "caso": "Producto escalar simple [1,2,-3,4]·[0.5,-1.5,4,2]",
+      "bits_esperados": "0xc0d00000",
+      "bits_leidos": "0xc0d00000",
+      "fflags_esperados": 0,
+      "fflags_leidos": 0,
+      "ok": true
+    }
+  ]
+}

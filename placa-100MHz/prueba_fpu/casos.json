@@ -1,0 +1,127 @@
+[
+  {
+    "caso": "FCVT.S.W -37",
+    "bits": "0xc2140000",
+    "fflags": 0
+  },
+  {
+    "caso": "FCVT.S.W 16777217, RNE",
+    "bits": "0x4b800000",
+    "fflags": 1
+  },
+  {
+    "caso": "FCVT.S.WU 4294967295, RNE",
+    "bits": "0x4f800000",
+    "fflags": 1
+  },
+  {
+    "caso": "FCVT.D.L 9007199254740993, RNE",
+    "bits": "0x4340000000000000",
+    "fflags": 1
+  },
+  {
+    "caso": "FCVT.D.WU 4294967295",
+    "bits": "0x41efffffffe00000",
+    "fflags": 0
+  },
+  {
+    "caso": "FCVT.D.S -1.5",
+    "bits": "0xbff8000000000000",
+    "fflags": 0
+  },
+  {
+    "caso": "FCVT.S.D 1+2^-24, RNE",
+    "bits": "0x3f800000",
+    "fflags": 1
+  },
+  {
+    "caso": "FCVT.S.D 1+2^-24, RUP",
+    "bits": "0x3f800001",
+    "fflags": 1
+  },
+  {
+    "caso": "FCVT.W.S 2.5, RNE",
+    "bits": "0x2",
+    "fflags": 1
+  },
+  {
+    "caso": "FCVT.W.S -3.75, RTZ",
+    "bits": "0xfffffffffffffffd",
+    "fflags": 1
+  },
+  {
+    "caso": "FCVT.WU.D -1, RNE",
+    "bits": "0x0",
+    "fflags": 16
+  },
+  {
+    "caso": "FCVT.L.D -7, RTZ",
+    "bits": "0xfffffffffffffff9",
+    "fflags": 0
+  },
+  {
+    "caso": "FCVT.W.S +inf, RNE",
+    "bits": "0x7fffffff",
+    "fflags": 16
+  },
+  {
+    "caso": "FCVT.WU.S 2147483648, RNE",
+    "bits": "0xffffffff80000000",
+    "fflags": 0
+  },
+  {
+    "caso": "FMADD.S 1.5*2+0.25",
+    "bits": "0x40500000",
+    "fflags": 0
+  },
+  {
+    "caso": "FMADD.D (-3)*0.5+2",
+    "bits": "0x3fe0000000000000",
+    "fflags": 0
+  },
+  {
+    "caso": "FMSUB.S 2*3-1.25",
+    "bits": "0x40980000",
+    "fflags": 0
+  },
+  {
+    "caso": "FMSUB.D (-2)*3-0.5",
+    "bits": "0xc01a000000000000",
+    "fflags": 0
+  },
+  {
+    "caso": "FNMSUB.D -(2*3)+7",
+    "bits": "0x3ff0000000000000",
+    "fflags": 0
+  },
+  {
+    "caso": "FNMADD.S -(1.5*2)-1",
+    "bits": "0xc0800000",
+    "fflags": 0
+  },
+  {
+    "caso": "FMADD.S (1+2^-23)*(1-2^-23)-1",
+    "bits": "0xa8800000",
+    "fflags": 0
+  },
+  {
+    "caso": "FMADD.D (1+2^-52)*(1-2^-52)-1",
+    "bits": "0xb970000000000000",
+    "fflags": 0
+  },
+  {
+    "caso": "FMADD.S inf*0+1",
+    "bits": "0x7fc00000",
+    "fflags": 16
+  },
+  {
+    "caso": "FMADD.D inf*0+1",
+    "bits": "0x7ff8000000000000",
+    "fflags": 16
+  },
+  {
+    "caso": "Producto escalar simple [1,2,-3,4]·[0.5,-1.5,4,2]",
+    "bits": "0xc0d00000",
+    "fflags": 0
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "started": "2026-11-13T00:38:01.066753-03:00",
+  "deadline_epoch": 1794569877.4296525,
+  "deadline_local": "2026-11-13T08:37:57.429652-03:00",
+  "frequency_mhz": 100,
+  "source": "/home/nachofalchi/Documents/ChatGPT/Tesis/Automatizacion-FPU-100MHz/implementacion_ddr/source",
+  "caches": "DDR cacheable 0x80000000..0xBFFFFFFF; I/D enabled at reset",
+  "rom": "ROM minima sin cambios",
+  "board_programming": false,
+  "hardware_validated": false,
+  "attempts": [
+    {
+      "name": "cache_incremental",
+      "tag": "cachedef",
+      "synth": "Vivado Synthesis Defaults",
+      "impl": "clone",
+      "incremental": true
+    },
+    {
+      "name": "cache_explore_remap",
+      "tag": "cachedef",
+      "synth": "Vivado Synthesis Defaults",
+      "impl": "Performance_ExploreWithRemap"
+    },
+    {
+      "name": "cache_extra_timing",
+      "tag": "cachedef",
+      "synth": "Vivado Synthesis Defaults",
+      "impl": "Performance_ExtraTimingOpt"
+    },
+    {
+      "name": "cache_net_delay",
+      "tag": "cachedef",
+      "synth": "Vivado Synthesis Defaults",
+      "impl": "Performance_NetDelay_high"
+    },
+    {
+      "name": "cache_perf_remap",
+      "tag": "cacheperf",
+      "synth": "Flow_PerfOptimized_high",
+      "impl": "Performance_ExploreWithRemap"
+    },
+    {
+      "name": "cache_refine",
+      "tag": "cachedef",
+      "synth": "Vivado Synthesis Defaults",
+      "impl": "Performance_RefinePlacement"
+    },
+    {
+      "name": "cache_perf_extra",
+      "tag": "cacheperf",
+      "synth": "Flow_PerfOptimized_high",
+      "impl": "Performance_ExtraTimingOpt"
+    },
+    {
+      "name": "cache_area_timing",
+      "tag": "cachearea",
+      "synth": "Flow_AreaOptimized_high",
+      "impl": "Performance_ExploreWithRemap"
+    }
+  ],
+  "reference_sha256": "f556399ff160de961137f8ce8a484c0fa902171c00f227b593fca6e10ed3cbb7",
+  "code": {
+    "allowed_constant_clock_pins.json": "53c02fe66019bcf0ef58d553ee2e378261b9272b1e637eb1cc21a7d3d2ac8a69",
+    "compilar_fsbl_100.py": "687157018883fc60fa5c7cb4c74ccccb905d9314e33fd2e99e7b84e2041a2598",
+    "run_ddr.py": "fb4702521fdfb8790d922b83c783421db85338734c4b310ab804d18e5beb88f1",
+    "run_ddr.tcl": "955f2fffe65ff6f38d9de41a2166c66bc6c342afbbe9480cb2a3bdb141f0ef79",
+    "test_timing_result.py": "5563ea445ec9e675730293583f782fc6a2d99bc8c851d3d28a51c80883aba028",
+    "timing_result.py": "0e7dfa8d3f60026d772e4cef70948aa33486e5ddff5fc2120c325a5026efa4c7",
+    "generar_fsbl_100.tcl": "b2237cc013c561f38bad7d0794646e6f39328be70058aad37f8ccccb0b0d6ac0",
+    "campaign.py": "ac7194ddf13f80c5dbe7cc79b4089f797b16a23234a7006b4e979e54370f8420",
+    "run_cache.py": "0e9fa0a719d9322eac2f96e54df67b4a757b05d41af0a52001091a21e2348086"
+  }
+}

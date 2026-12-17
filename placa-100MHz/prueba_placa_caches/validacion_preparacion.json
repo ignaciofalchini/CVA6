@@ -1,0 +1,33 @@
+{
+  "hardware_executed": false,
+  "bitstream_modified": false,
+  "build": "PASS; ELF entry y primera instrucción en 0x80000000 comprobados",
+  "decoder_tests": "8 PASS con evidencia sintética",
+  "tcl": "PASS con APIs simuladas; XSDB y Vivado reales pendientes",
+  "logic_simulation": {
+    "scope": "Lógica de programa con CSRs CVA6 sustituidos; no valida PMU ni cachés ni placa",
+    "results": [
+      {
+        "mode": 0,
+        "logic": "PASS",
+        "cache_simulation": false
+      },
+      {
+        "mode": 1,
+        "logic": "PASS",
+        "cache_simulation": false
+      },
+      {
+        "mode": 2,
+        "logic": "PASS",
+        "cache_simulation": false
+      },
+      {
+        "mode": 3,
+        "logic": "PASS",
+        "cache_simulation": false
+      }
+    ]
+  },
+  "notes": "La simulación no valida las cachés ni PMU del CVA6. Ejecutar PROCEDIMIENTO.md en la KR260."
+}

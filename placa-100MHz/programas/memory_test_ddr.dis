@@ -1,0 +1,133 @@
+
+/home/nachofalchi/Documents/ChatGPT/Tesis/Automatizacion-FPU-100MHz/implementacion_ddr/programas/memory_test_ddr.elf:     file format elf64-littleriscv
+
+
+Disassembly of section .text.init:
+
+0000000080000000 <_start>:
+    80000000:	00000297          	auipc	t0,0x0
+    80000004:	15828293          	addi	t0,t0,344 # 80000158 <trap>
+    80000008:	30529073          	csrw	mtvec,t0
+    8000000c:	00001437          	lui	s0,0x1
+    80000010:	8014041b          	addiw	s0,s0,-2047 # 801 <_start-0x7ffff7ff>
+    80000014:	01441413          	slli	s0,s0,0x14
+    80000018:	00020ab7          	lui	s5,0x20
+    8000001c:	041a8a9b          	addiw	s5,s5,65 # 20041 <_start-0x7ffdffbf>
+    80000020:	00ea9a93          	slli	s5,s5,0xe
+    80000024:	000c04b7          	lui	s1,0xc0
+    80000028:	fff4849b          	addiw	s1,s1,-1 # bffff <_start-0x7ff40001>
+    8000002c:	00c49493          	slli	s1,s1,0xc
+    80000030:	0004b023          	sd	zero,0(s1)
+    80000034:	0004b423          	sd	zero,8(s1)
+    80000038:	0004b823          	sd	zero,16(s1)
+    8000003c:	0004bc23          	sd	zero,24(s1)
+    80000040:	0ff0000f          	fence
+    80000044:	02ad5937          	lui	s2,0x2ad5
+    80000048:	2ad9091b          	addiw	s2,s2,685 # 2ad52ad <_start-0x7d52ad53>
+    8000004c:	00c91913          	slli	s2,s2,0xc
+    80000050:	52b90913          	addi	s2,s2,1323
+    80000054:	00d91913          	slli	s2,s2,0xd
+    80000058:	aa590913          	addi	s2,s2,-1371
+    8000005c:	00c91913          	slli	s2,s2,0xc
+    80000060:	5aa90913          	addi	s2,s2,1450
+    80000064:	00200993          	li	s3,2
+
+0000000080000068 <write_pass>:
+    80000068:	00040293          	mv	t0,s0
+
+000000008000006c <write_loop>:
+    8000006c:	0122c333          	xor	t1,t0,s2
+    80000070:	0062b023          	sd	t1,0(t0)
+    80000074:	00828293          	addi	t0,t0,8
+    80000078:	ff529ae3          	bne	t0,s5,8000006c <write_loop>
+    8000007c:	0ff0000f          	fence
+    80000080:	00040293          	mv	t0,s0
+
+0000000080000084 <read_loop>:
+    80000084:	0122c333          	xor	t1,t0,s2
+    80000088:	0002b383          	ld	t2,0(t0)
+    8000008c:	0a731663          	bne	t1,t2,80000138 <test_fail>
+    80000090:	00828293          	addi	t0,t0,8
+    80000094:	ff5298e3          	bne	t0,s5,80000084 <read_loop>
+    80000098:	fff94913          	not	s2,s2
+    8000009c:	fff98993          	addi	s3,s3,-1
+    800000a0:	fc0994e3          	bnez	s3,80000068 <write_pass>
+    800000a4:	00040293          	mv	t0,s0
+    800000a8:	074000ef          	jal	8000011c <write_probe>
+    800000ac:	00002a37          	lui	s4,0x2
+
+00000000800000b0 <sparse_write>:
+    800000b0:	014402b3          	add	t0,s0,s4
+    800000b4:	068000ef          	jal	8000011c <write_probe>
+    800000b8:	001a1a13          	slli	s4,s4,0x1
+    800000bc:	40000e37          	lui	t3,0x40000
+    800000c0:	ffca68e3          	bltu	s4,t3,800000b0 <sparse_write>
+    800000c4:	0030029b          	addiw	t0,zero,3
+    800000c8:	01e29293          	slli	t0,t0,0x1e
+    800000cc:	ff828293          	addi	t0,t0,-8
+    800000d0:	04c000ef          	jal	8000011c <write_probe>
+    800000d4:	0ff0000f          	fence
+    800000d8:	00040293          	mv	t0,s0
+    800000dc:	04c000ef          	jal	80000128 <read_probe>
+    800000e0:	00002a37          	lui	s4,0x2
+
+00000000800000e4 <sparse_read>:
+    800000e4:	014402b3          	add	t0,s0,s4
+    800000e8:	040000ef          	jal	80000128 <read_probe>
+    800000ec:	001a1a13          	slli	s4,s4,0x1
+    800000f0:	40000e37          	lui	t3,0x40000
+    800000f4:	ffca68e3          	bltu	s4,t3,800000e4 <sparse_read>
+    800000f8:	0030029b          	addiw	t0,zero,3
+    800000fc:	01e29293          	slli	t0,t0,0x1e
+    80000100:	ff828293          	addi	t0,t0,-8
+    80000104:	024000ef          	jal	80000128 <read_probe>
+    80000108:	0ff0000f          	fence
+    8000010c:	00100313          	li	t1,1
+    80000110:	0064b023          	sd	t1,0(s1)
+    80000114:	0ff0000f          	fence
+
+0000000080000118 <test_pass>:
+    80000118:	0000006f          	j	80000118 <test_pass>
+
+000000008000011c <write_probe>:
+    8000011c:	0122c333          	xor	t1,t0,s2
+    80000120:	0062b023          	sd	t1,0(t0)
+    80000124:	00008067          	ret
+
+0000000080000128 <read_probe>:
+    80000128:	0122c333          	xor	t1,t0,s2
+    8000012c:	0002b383          	ld	t2,0(t0)
+    80000130:	00731463          	bne	t1,t2,80000138 <test_fail>
+    80000134:	00008067          	ret
+
+0000000080000138 <test_fail>:
+    80000138:	0054b423          	sd	t0,8(s1)
+    8000013c:	0064b823          	sd	t1,16(s1)
+    80000140:	0074bc23          	sd	t2,24(s1)
+    80000144:	0ff0000f          	fence
+    80000148:	fff00e13          	li	t3,-1
+    8000014c:	01c4b023          	sd	t3,0(s1)
+    80000150:	0ff0000f          	fence
+
+0000000080000154 <fail_halt>:
+    80000154:	0000006f          	j	80000154 <fail_halt>
+
+0000000080000158 <trap>:
+    80000158:	000c04b7          	lui	s1,0xc0
+    8000015c:	fff4849b          	addiw	s1,s1,-1 # bffff <_start-0x7ff40001>
+    80000160:	00c49493          	slli	s1,s1,0xc
+    80000164:	341022f3          	csrr	t0,mepc
+    80000168:	34202373          	csrr	t1,mcause
+    8000016c:	343023f3          	csrr	t2,mtval
+    80000170:	0054b423          	sd	t0,8(s1)
+    80000174:	0064b823          	sd	t1,16(s1)
+    80000178:	0074bc23          	sd	t2,24(s1)
+    8000017c:	0ff0000f          	fence
+    80000180:	ffe00e13          	li	t3,-2
+    80000184:	01c4b023          	sd	t3,0(s1)
+    80000188:	0ff0000f          	fence
+
+000000008000018c <trap_halt>:
+    8000018c:	0000006f          	j	8000018c <trap_halt>
+    80000190:	0000                	.insn	2, 0x
+	...

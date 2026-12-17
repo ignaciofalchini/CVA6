@@ -1,0 +1,28 @@
+{
+  "resultado": "PASS_MATMUL",
+  "modo": 1,
+  "csr_i": 1,
+  "csr_d": 0,
+  "lado_matriz": 64,
+  "fma_por_ejecucion": 262144,
+  "elementos_verificados": 24576,
+  "ciclos_todas_las_ejecuciones": [
+    16352401,
+    16352121,
+    16352102,
+    16352121,
+    16352100,
+    16352121
+  ],
+  "ciclos_primera": 16352401,
+  "ciclos_mediana_restantes": 16352121,
+  "misses_d_todas_las_ejecuciones": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fflags": 0
+}

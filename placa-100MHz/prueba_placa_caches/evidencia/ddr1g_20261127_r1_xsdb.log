@@ -1,0 +1,87 @@
+Definiciones cargadas; no se accedió a la placa. Ver PROCEDIMIENTO.md.
+Usar icache4::probar ETIQUETA 1 para completar la corrida.
+PASS: paquetes y 4032 archivos de respaldo intactos; prueba íntegra. No valida hardware.
+attempting to launch hw_server
+
+****** Xilinx hw_server v2026.1
+  **** Build date : May 29 2026 at 20:56:35
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+INFO: hw_server application started
+INFO: Use Ctrl-C to exit hw_server application
+
+INFO: To connect to this hw_server instance use url: TCP:127.0.0.1:3121
+
+EJECUTAR rrd pc Y GUARDAR SALIDA. Debe estar en 0xFFFC85EC o 0xFFFC85F0 (XFsbl_Loop de ESTE ELF).
+Si coincide: cacheprobe::cargar <PC_LEIDO>. Si no: detener, guardar fallo y reiniciar procedimiento completo.
+FSBL PC=0xFFFC85F0 estado=0x00000000
+REG 0xFF5E00C0 = 0x01010A00
+REG 0xFFCA3010 = 0xA0002FDE
+REG 0xFD070004 = 0x00000001
+REG 0xFD080030 = 0x80004FFF
+REG 0xFF0A0054 = 0x00000000
+REG 0xFF0A0344 = 0x80000000
+REG 0xFF0A0348 = 0x80000000
+REG 0xFD380000 = 0x000003B1
+REG 0xFD380014 = 0x000003B1
+REG 0xFF5E00C0 = 0x01010A00
+REG 0xFFCA3010 = 0xA0002FDE
+REG 0xFD070004 = 0x00000001
+REG 0xFD080030 = 0x80004FFF
+REG 0xFF0A0054 = 0x00000000
+REG 0xFF0A0344 = 0x80000000
+REG 0xFF0A0348 = 0x80000000
+REG 0xFD380000 = 0x000003B1
+REG 0xFD380014 = 0x000003B1
+PROGRESO 0s fase=1 bloques=0/1024 errores=0
+PROGRESO 5s fase=1 bloques=225/1024 errores=0
+PROGRESO 10s fase=1 bloques=450/1024 errores=0
+PROGRESO 15s fase=1 bloques=675/1024 errores=0
+PROGRESO 20s fase=1 bloques=899/1024 errores=0
+PROGRESO 25s fase=2 bloques=50/1024 errores=0
+PROGRESO 30s fase=2 bloques=164/1024 errores=0
+PROGRESO 35s fase=2 bloques=278/1024 errores=0
+PROGRESO 40s fase=2 bloques=391/1024 errores=0
+PROGRESO 45s fase=2 bloques=505/1024 errores=0
+PROGRESO 50s fase=2 bloques=619/1024 errores=0
+PROGRESO 55s fase=2 bloques=732/1024 errores=0
+PROGRESO 60s fase=2 bloques=846/1024 errores=0
+PROGRESO 65s fase=2 bloques=960/1024 errores=0
+PROGRESO 70s fase=3 bloques=98/1024 errores=0
+PROGRESO 75s fase=3 bloques=323/1024 errores=0
+PROGRESO 80s fase=3 bloques=548/1024 errores=0
+PROGRESO 85s fase=3 bloques=773/1024 errores=0
+PROGRESO 90s fase=3 bloques=998/1024 errores=0
+PROGRESO 95s fase=4 bloques=100/1024 errores=0
+PROGRESO 100s fase=4 bloques=214/1024 errores=0
+PROGRESO 105s fase=4 bloques=328/1024 errores=0
+PROGRESO 110s fase=4 bloques=441/1024 errores=0
+PROGRESO 115s fase=4 bloques=555/1024 errores=0
+PROGRESO 120s fase=4 bloques=668/1024 errores=0
+PROGRESO 125s fase=4 bloques=782/1024 errores=0
+PROGRESO 130s fase=4 bloques=896/1024 errores=0
+PROGRESO 135s fase=4 bloques=1009/1024 errores=0
+Barrido terminado. Muestreando los extremos de cada bloque desde el PS.
+Evidencia: /home/nachofalchi/Documents/ChatGPT/Tesis/Automatizacion-FPU-100MHz/campana_caches_100MHz_20261113/prueba_placa_caches/evidencia/ddr1g_20261127_r1
+{
+  "resultado": "PASS_DDR_1GIB",
+  "fase": 4,
+  "bloques_en_fase": 1024,
+  "bloques_por_pasada": [
+    1024,
+    1024,
+    1024,
+    1024
+  ],
+  "errores_cva6": 0,
+  "csr_d": 0,
+  "ciclos": 13597989067,
+  "primera_direccion_cva6": "0x80001000",
+  "ultima_direccion_cva6": "0xbfffdfff",
+  "bytes_por_patron": 1073729536,
+  "patrones_verificados": 2,
+  "comparaciones_de_64_bits": 268432384,
+  "muestras_ps_de_64_bits": 2048,
+  "errores_ps": 0
+}

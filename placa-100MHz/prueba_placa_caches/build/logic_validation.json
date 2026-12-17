@@ -1,0 +1,25 @@
+{
+  "scope": "L\u00f3gica de programa con CSRs CVA6 sustituidos; no valida PMU ni cach\u00e9s ni placa",
+  "results": [
+    {
+      "mode": 0,
+      "logic": "PASS",
+      "cache_simulation": false
+    },
+    {
+      "mode": 1,
+      "logic": "PASS",
+      "cache_simulation": false
+    },
+    {
+      "mode": 2,
+      "logic": "PASS",
+      "cache_simulation": false
+    },
+    {
+      "mode": 3,
+      "logic": "PASS",
+      "cache_simulation": false
+    }
+  ]
+}

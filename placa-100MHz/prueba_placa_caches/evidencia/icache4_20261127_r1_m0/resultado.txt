@@ -1,0 +1,3 @@
+CONTROL_SIN_ICACHE_OK
+estado=1 fase=4 nonce=1795804303540865 modo=0
+CSR I=0 | misses frío=0 | misses caliente=0 | vueltas calientes=1024 | ciclos calientes=106890025

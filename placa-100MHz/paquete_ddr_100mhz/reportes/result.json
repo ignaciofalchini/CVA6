@@ -1,0 +1,51 @@
+{
+  "status": "timing_passed",
+  "reasons": [],
+  "metrics": {
+    "wns_ns": 0.0,
+    "tns_ns": 0.0,
+    "setup_failing_endpoints": 0,
+    "setup_total_endpoints": 97508,
+    "whs_ns": 0.0,
+    "ths_ns": 0.0,
+    "hold_failing_endpoints": 0,
+    "hold_total_endpoints": 97492,
+    "wpws_ns": 3.5,
+    "tpws_ns": 0.0,
+    "pulse_failing_endpoints": 0,
+    "pulse_total_endpoints": 35484,
+    "constraint_counts": {
+      "no_clock": 0,
+      "constant_clock": 0,
+      "pulse_width_clock": 0,
+      "unconstrained_internal_endpoints": 75,
+      "no_input_delay": 0,
+      "no_output_delay": 0,
+      "multiple_clock": 0,
+      "generated_clocks": 0,
+      "loops": 0,
+      "partial_input_delay": 0,
+      "partial_output_delay": 0,
+      "latch_loops": 0
+    },
+    "constant_clock_pin_count": 75,
+    "routable_nets": 89391,
+    "fully_routed_nets": 89391,
+    "routing_errors": 0,
+    "drc_checks": 189,
+    "methodology_checks": 69,
+    "bus_skew_min_slack_ns": 9.478,
+    "bus_skew_constraints": 4,
+    "reported_period_ns": 10.0
+  },
+  "fallback_allowed": false,
+  "report_sha256": {
+    "timing_summary": "318e7b793c3fb404329a3b7bcab92f4f17dad16549fbda2f00b0a28e95118929",
+    "check_timing": "8494d2841ffa839fb4e6d78d1a5af544c1a439a4f8a3d1e37d3a4a64fa5e15ee",
+    "route_status": "9200d5ab25c876357f166e5a6e9b3c18f08e7a52ced1d8bd81ffe006b52bfa5f",
+    "drc": "6f0f8f09b18a10711de08d371534d1de0f53b27032991142644d58d4b026c158",
+    "methodology": "4542c1f45944a0f43b0c96f1bb5329329d5bb0d00dba9ea3149e7d62fffdd60a",
+    "bus_skew": "030674a5822da2c2c0ccb2140f658e01d915180ff43cabc020f99a926b483b46",
+    "clocks": "ef288e64da34444cd8946d64bc333474d8cf968ef6762fad6080dfc45a6c4dfa"
+  }
+}

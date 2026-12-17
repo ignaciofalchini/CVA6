@@ -1,0 +1,13 @@
+{
+  "resultado": "PASS_DDR",
+  "modo": 1,
+  "csr_i": 1,
+  "csr_d": 0,
+  "ciclos_lectura_frio_4KiB": 16653,
+  "ciclos_lectura_128_pasadas_4KiB": 2113794,
+  "ciclos_escritura_64KiB_con_fence": 139334,
+  "misses_d_frio": 0,
+  "misses_d_128_pasadas": 0,
+  "bytes_releidos_por_ps": 65536,
+  "carriles_de_byte_verificados": 8
+}
